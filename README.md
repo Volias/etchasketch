@@ -1,0 +1,1 @@
+This is a very basic application that performs similar to the old school etcha sketch games.
